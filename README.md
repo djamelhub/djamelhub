@@ -22,9 +22,17 @@ Goals
 - Explore simulations and control systems.
 - Document my learning and progress.
 
-Projects
+ Projects
 
-Coming soon — currently working on my first projects...
+[Projectile Motion Calculator]([YOUR_GITHUB_REPOSITORY_LINK](https://github.com/djamelhub/projectile-motion-calculator))
+
+A Python-based calculator for ideal projectile motion.
+
+- Calculates flight time, maximum height and horizontal range.
+- Includes input validation.
+- Uses Python's math module.
+
+More projects in development.
 
 
 
