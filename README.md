@@ -24,7 +24,7 @@ Goals
 
  Projects
 
-[Projectile Motion Calculator]([YOUR_GITHUB_REPOSITORY_LINK](https://github.com/djamelhub/projectile-motion-calculator))
+[Projectile Motion Calculator](https://github.com/djamelhub/projectile-motion-calculator)
 
 A Python-based calculator for ideal projectile motion.
 
